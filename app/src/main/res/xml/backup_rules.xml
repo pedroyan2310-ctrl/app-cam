@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Regras de backup para Android < 12. Nada no armazenamento privado do
+     app precisa ser restaurado: fotos e vídeos vão direto pro MediaStore. -->
+<full-backup-content>
+    <exclude domain="file" path="." />
+</full-backup-content>

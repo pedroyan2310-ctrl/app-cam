@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Anel externo: barril da lente -->
+    <path
+        android:strokeColor="#6FE3FF"
+        android:strokeWidth="7"
+        android:pathData="M54,27 A27,27 0 1 1 53.9,27 Z" />
+    <!-- Íris interna -->
+    <path
+        android:fillColor="#13131A"
+        android:pathData="M54,38 A16,16 0 1 1 53.9,38 Z" />
+    <!-- Brilho especular (toque "vidro") -->
+    <path
+        android:fillColor="#AEEFFF"
+        android:fillAlpha="0.85"
+        android:pathData="M45,34 a5,3.2 20 1 1 -0.2,0 Z" />
+</vector>

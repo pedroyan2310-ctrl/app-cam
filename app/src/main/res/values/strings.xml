@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlassCam</string>
+
+    <string name="permission_rationale">O GlassCam precisa da câmera (e do microfone para vídeo) para funcionar.</string>
+    <string name="permission_denied">Sem permissão de câmera o app não funciona. Toque para tentar de novo.</string>
+    <string name="grant_permission">Permitir acesso</string>
+
+    <string name="mode_photo">Foto</string>
+    <string name="mode_video">Vídeo</string>
+    <string name="mode_live">Live</string>
+
+    <string name="filter_normal">Normal</string>
+    <string name="filter_bw">P&amp;B</string>
+    <string name="filter_vivid">Vívido</string>
+    <string name="filter_glow">Glow</string>
+
+    <string name="hd_toggle">HD</string>
+    <string name="ai_enhance_toggle">Realce IA</string>
+    <string name="sharpness_label">Nitidez</string>
+    <string name="warmth_label">Temperatura</string>
+    <string name="brightness_label">Brilho</string>
+
+    <string name="saved_photo">Foto salva na galeria</string>
+    <string name="saved_video">Vídeo salvo na galeria</string>
+    <string name="saved_live">Live Photo salva na galeria</string>
+    <string name="saved_live_no_preroll">Live Photo salva (sem o trecho de antes)</string>
+    <string name="save_error">Não deu pra salvar: %1$s</string>
+    <string name="camera_start_error">Não consegui iniciar a câmera: %1$s</string>
+
+    <string name="switch_camera">Trocar câmera</string>
+    <string name="shutter">Disparar</string>
+    <string name="shutter_video_start">Iniciar gravação</string>
+    <string name="shutter_video_stop">Parar gravação</string>
+    <string name="shutter_live">Capturar Live Photo</string>
+    <string name="flash_on">Desligar flash</string>
+    <string name="flash_off">Ligar flash</string>
+    <string name="hd_on">Desligar modo HD</string>
+    <string name="hd_off">Ligar modo HD</string>
+    <string name="adjustments">Ajustes e realce</string>
+    <string name="last_photo">Ver últimas fotos</string>
+    <string name="live_badge">LIVE</string>
+
+    <string name="permission_rationale_title">Precisamos da câmera</string>
+    <string name="permission_denied_settings">Sem a permissão o GlassCam não funciona. Abra as configurações do app pra liberar o acesso.</string>
+    <string name="open_settings">Abrir configurações</string>
+</resources>

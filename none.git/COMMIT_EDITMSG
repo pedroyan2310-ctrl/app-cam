@@ -1,0 +1,9 @@
+GlassCam: câmera Android com modo HD, filtros, Live Photo e realce de imagem
+
+Primeira versão completa do app: CameraX (foto/vídeo/live com pré-roll),
+pipeline de realce (nitidez, temperatura, P&B/vívido/glow, auto-enhance),
+UI em Jetpack Compose com visual "liquid glass", e workflow do GitHub
+Actions pra gerar o APK sem precisar de Android SDK local.
+
+Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_019dcPTdft3fzk7kSoX672j1

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A Activity é hospedada 100% em Compose; este tema só cobre a janela
+         (splash/status bar) antes do Compose assumir. -->
+    <style name="Theme.GlassCam" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/glass_background</item>
+        <item name="android:navigationBarColor">@color/glass_background</item>
+        <item name="android:windowBackground">@color/glass_background</item>
+    </style>
+</resources>
